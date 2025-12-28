@@ -1,0 +1,13 @@
+@import "@productivity/ui/src/styles.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}

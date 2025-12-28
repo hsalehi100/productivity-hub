@@ -1,0 +1,79 @@
+0 verbose cli /Users/hsalehi/Desktop/hani-dev/productivity-hub/.tools/node-v20.11.1-darwin-arm64/bin/node /Users/hsalehi/Desktop/hani-dev/productivity-hub/.tools/node-v20.11.1-darwin-arm64/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.2.4
+2 info using node@v20.11.1
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 1ms
+5 timing config:load:file:/Users/hsalehi/Desktop/hani-dev/productivity-hub/.tools/node-v20.11.1-darwin-arm64/lib/node_modules/npm/npmrc Completed in 0ms
+6 timing config:load:builtin Completed in 1ms
+7 timing config:load:cli Completed in 1ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:/Users/hsalehi/Desktop/hani-dev/productivity-hub/.npmrc Completed in 1ms
+10 timing config:load:project Completed in 2ms
+11 timing config:load:file:/Users/hsalehi/Desktop/hani-dev/productivity-hub/.home/.npmrc Completed in 0ms
+12 timing config:load:user Completed in 0ms
+13 timing config:load:file:/Users/hsalehi/Desktop/hani-dev/productivity-hub/.tools/node-v20.11.1-darwin-arm64/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 1ms
+15 timing config:load:setEnvs Completed in 0ms
+16 timing config:load Completed in 7ms
+17 timing npm:load:configload Completed in 7ms
+18 timing config:load:flatten Completed in 1ms
+19 timing npm:load:mkdirpcache Completed in 0ms
+20 timing npm:load:mkdirplogs Completed in 0ms
+21 verbose title npm exec create-next-app@latest apps/web --use-npm --ts --app --tailwind --eslint --src-dir false --import-alias @/* --yes --skip-install
+22 verbose argv "exec" "--" "create-next-app@latest" "apps/web" "--use-npm" "--ts" "--app" "--tailwind" "--eslint" "--src-dir" "false" "--import-alias" "@/*" "--yes" "--skip-install"
+23 timing npm:load:setTitle Completed in 1ms
+24 timing npm:load:display Completed in 0ms
+25 verbose logfile logs-max:10 dir:/Users/hsalehi/Desktop/hani-dev/productivity-hub/.npm-cache/_logs/2025-11-17T08_55_15_088Z-
+26 verbose logfile /Users/hsalehi/Desktop/hani-dev/productivity-hub/.npm-cache/_logs/2025-11-17T08_55_15_088Z-debug-0.log
+27 timing npm:load:logFile Completed in 5ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 21ms
+31 silly logfile done cleaning log files
+32 timing arborist:ctor Completed in 1ms
+33 http fetch GET 200 https://registry.npmjs.org/create-next-app 246ms (cache miss)
+34 timing arborist:ctor Completed in 0ms
+35 timing arborist:ctor Completed in 0ms
+36 warn exec The following package was not found and will be installed: create-next-app@16.0.3
+37 timing arborist:ctor Completed in 0ms
+38 timing idealTree:init Completed in 2ms
+39 timing idealTree:userRequests Completed in 0ms
+40 silly idealTree buildDeps
+41 silly fetch manifest create-next-app@16.0.3
+42 http fetch GET 200 https://registry.npmjs.org/create-next-app 8ms (cache hit)
+43 silly placeDep ROOT create-next-app@16.0.3 OK for:  want: 16.0.3
+44 timing idealTree:#root Completed in 23ms
+45 timing idealTree:node_modules/create-next-app Completed in 0ms
+46 timing idealTree:buildDeps Completed in 23ms
+47 timing idealTree:fixDepFlags Completed in 0ms
+48 timing idealTree Completed in 25ms
+49 timing reify:loadTrees Completed in 25ms
+50 timing reify:diffTrees Completed in 1ms
+51 silly reify moves {}
+52 timing reify:retireShallow Completed in 0ms
+53 timing reify:createSparse Completed in 1ms
+54 timing reify:loadBundles Completed in 0ms
+55 silly audit bulk request { 'create-next-app': [ '16.0.3' ] }
+56 silly tarball no local data for create-next-app@https://registry.npmjs.org/create-next-app/-/create-next-app-16.0.3.tgz. Extracting by manifest.
+57 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 68ms
+58 timing auditReport:getReport Completed in 68ms
+59 silly audit report {}
+60 timing auditReport:init Completed in 0ms
+61 timing reify:audit Completed in 69ms
+62 http fetch GET 200 https://registry.npmjs.org/create-next-app/-/create-next-app-16.0.3.tgz 196ms (cache miss)
+63 timing reifyNode:node_modules/create-next-app Completed in 199ms
+64 timing reify:unpack Completed in 199ms
+65 timing reify:unretire Completed in 0ms
+66 timing build:queue Completed in 0ms
+67 timing build:link:node_modules/create-next-app Completed in 1ms
+68 timing build:link Completed in 1ms
+69 timing build:deps Completed in 2ms
+70 timing build Completed in 2ms
+71 timing reify:build Completed in 2ms
+72 timing reify:trash Completed in 0ms
+73 timing reify:save Completed in 2ms
+74 timing reify Completed in 233ms
+75 timing command:exec Completed in 984ms
+76 verbose exit 0
+77 timing npm Completed in 1206ms
+78 info ok
